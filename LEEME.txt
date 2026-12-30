@@ -1,0 +1,23 @@
+FOOTBALL 3D — PROTOTIPO v0.2 CORREGIDO
+
+CAMBIO
+- Los 20 clubes ya están incluidos directamente en los selectores del HTML.
+- Se evita que el menú aparezca vacío si falla la carga dinámica de opciones.
+
+IMPORTANTE: cómo abrir el juego
+El juego usa Three.js como módulo JavaScript desde un CDN. Por seguridad, algunos navegadores no ejecutan módulos cuando se abre el archivo directamente (file://). Debes servirlo desde un servidor local o publicarlo en una web.
+
+OPCIÓN RECOMENDADA EN PC (GRATIS)
+1. Descomprime el ZIP.
+2. Abre la carpeta en Visual Studio Code.
+3. Instala la extensión Live Server.
+4. Clic derecho en index.html → Open with Live Server.
+
+OPCIÓN ONLINE GRATUITA
+Puedes subir index.html a GitHub Pages o Netlify y abrir la dirección web resultante.
+
+CONTROLES
+WASD/flechas: moverse · Espacio: disparar · E: pase · Shift: correr · R: recolocar.
+En móvil aparecen controles táctiles.
+
+Es un prototipo no oficial. Los nombres de clubes son opciones de demostración; no incluye escudos ni equipaciones oficiales licenciadas.
